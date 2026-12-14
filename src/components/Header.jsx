@@ -25,16 +25,27 @@ export default function Header() {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
     >
-      <a href="#" className="logo" onClick={() => setOpen(false)}>
-        <div className="logo-mark"><img src="/logo.png" alt="GCGC logo" /></div>
+      <a
+        href="#"
+        className="logo"
+        onClick={() => setOpen(false)}
+        aria-label="Grandview Computational Geography Company Ltd"
+      >
+        <div className="logo-mark">
+          <img src="/logo.png" alt="" />
+        </div>
         <div className="logo-text">
-          GRANDVIEW
-          <span>COMPUTATIONAL GEOGRAPHY<br />COMPANY LTD</span>
+          <div className="logo-name">GRANDVIEW</div>
+          <div className="logo-sub">
+            COMPUTATIONAL GEOGRAPHY<br />COMPANY LTD
+          </div>
         </div>
       </a>
 
       <nav className="desktop-nav">
-        {links.map(l => <a key={l.href} href={l.href}>{l.label}</a>)}
+        {links.map(l => (
+          <a key={l.href} href={l.href}>{l.label}</a>
+        ))}
         <a href="#pilot" className="btn btn-primary">Explore a pilot ↗</a>
       </nav>
 
@@ -57,7 +68,9 @@ export default function Header() {
             transition={{ duration: 0.25 }}
           >
             {links.map(l => (
-              <a key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</a>
+              <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
+                {l.label}
+              </a>
             ))}
             <a href="#pilot" className="btn btn-primary" onClick={() => setOpen(false)}>
               Explore a pilot ↗
