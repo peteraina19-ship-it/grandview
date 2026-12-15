@@ -15,7 +15,10 @@ export default function Hero() {
       <div className="hero-glow" aria-hidden="true" />
       <motion.div variants={container} initial="hidden" animate="show" className="hero-inner">
         <motion.div variants={item} className="eyebrow">
-          <span className="eyebrow-dot" /> Computational geography • Built for Africa
+          <span className="eyebrow-dot" aria-hidden="true" />
+          <span className="eyebrow-text">
+            Computational geography • Built for Africa
+          </span>
         </motion.div>
         <motion.h1 variants={item}>
           Every place has potential.<br />

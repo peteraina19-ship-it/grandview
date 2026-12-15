@@ -51,7 +51,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 0 40px;
   height: 84px;
-  background: rgba(5, 8, 7, 0.75);
+  background: rgba(5, 8, 7, 0.78);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid transparent;
@@ -63,7 +63,7 @@ img { display: block; max-width: 100%; }
   border-bottom-color: var(--border);
 }
 
-/* --- BRAND LOCKUP (ONLY ONE SET OF RULES) --- */
+/* --- BRAND LOCKUP --- */
 .logo {
   display: flex;
   align-items: center;
@@ -82,19 +82,19 @@ img { display: block; max-width: 100%; }
   align-items: center;
   justify-content: center;
   overflow: visible;
-  transition: width 0.3s var(--ease), height 0.3s var(--ease);
 }
 .header.is-scrolled .logo-mark {
-  width: 52px;
-  height: 52px;
+  width: 54px;
+  height: 54px;
 }
 
+/* Zoom via width/height (not transform) so mobile refresh renders sharp */
 .logo-mark img {
-  width: 100%;
-  height: 100%;
+  width: 138%;
+  height: 138%;
+  max-width: none;
   object-fit: contain;
   display: block;
-  transform: scale(1.38);
   filter: drop-shadow(0 0 10px rgba(0, 232, 135, 0.22));
 }
 
@@ -154,7 +154,6 @@ img { display: block; max-width: 100%; }
 }
 .btn-primary {
   background: var(--green); color: #04140c;
-  box-shadow: 0 0 0 rgba(0, 232, 135, 0);
 }
 .btn-primary:hover {
   background: var(--green-bright);
@@ -184,7 +183,7 @@ img { display: block; max-width: 100%; }
 .hero {
   position: relative;
   max-width: 940px; margin: 0 auto;
-  padding: 130px 40px 110px;
+  padding: 120px 40px 110px;
   text-align: center;
 }
 .hero-glow {
@@ -197,17 +196,21 @@ img { display: block; max-width: 100%; }
   z-index: -1;
 }
 .eyebrow {
-  display: inline-flex; align-items: center; gap: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 9px;
   font-size: 12px; font-weight: 600; letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--green);
   margin-bottom: 26px;
+  max-width: 100%;
 }
 .eyebrow-dot {
   width: 6px; height: 6px; border-radius: 50%;
   background: var(--green);
+  flex-shrink: 0;
   box-shadow: 0 0 0 0 rgba(0, 232, 135, 0.6);
   animation: pulse 2.2s ease-out infinite;
 }
+.eyebrow-text { display: inline-block; }
 @keyframes pulse {
   0%   { box-shadow: 0 0 0 0 rgba(0, 232, 135, 0.55); }
   70%  { box-shadow: 0 0 0 10px rgba(0, 232, 135, 0); }
@@ -506,8 +509,10 @@ footer {
   cursor: pointer;
   flex-direction: column;
   justify-content: center;
+  align-items: flex-end;
   gap: 5px;
   padding: 8px;
+  flex-shrink: 0;
 }
 .menu-toggle span {
   display: block; height: 1.5px; width: 22px;
@@ -534,24 +539,66 @@ footer {
 
 /* --- RESPONSIVE --- */
 @media (max-width: 900px) {
-  .header { padding: 0 20px; height: 72px; }
+  .header { padding: 0 18px; height: 70px; }
   .header.is-scrolled { height: 64px; }
   .desktop-nav { display: none; }
   .menu-toggle { display: flex; }
 
-  .logo { gap: 8px; }
-  .logo-mark { width: 52px; height: 52px; }
-  .header.is-scrolled .logo-mark { width: 44px; height: 44px; }
-  .logo-name { font-size: 13px; letter-spacing: 0.11em; }
-  .logo-sub { font-size: 7.5px; letter-spacing: 0.08em; line-height: 1.4; margin-top: 3px; }
+  /* Keep globe size constant on mobile — prevents refresh shrink */
+  .logo { gap: 8px; min-width: 0; }
+  .logo-mark,
+  .header.is-scrolled .logo-mark {
+    width: 46px;
+    height: 46px;
+  }
+  .logo-mark img {
+    width: 145%;
+    height: 145%;
+    max-width: none;
+  }
 
-  .hero { padding: 80px 20px 80px; }
+  .logo-name {
+    font-size: 13.5px;
+    letter-spacing: 0.13em;
+  }
+  .logo-sub {
+    font-size: 8.5px;
+    letter-spacing: 0.07em;
+    line-height: 1.35;
+    margin-top: 3px;
+  }
+
+  .hero { padding: 64px 20px 84px; }
+  .hero-glow { width: 100%; height: 280px; top: 20px; }
+  .eyebrow {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    line-height: 1.45;
+    padding: 0 6px;
+    text-align: left;
+    max-width: 340px;
+  }
+  .eyebrow-text {
+    display: inline;
+    white-space: normal;
+    text-align: left;
+  }
+
+  h1 { font-size: clamp(2.15rem, 9.5vw, 2.8rem); }
+  .lead { font-size: 15.5px; margin-bottom: 32px; }
+
   .section, .closing { padding-left: 20px; padding-right: 20px; }
+  .section { padding-top: 64px; padding-bottom: 64px; }
   .principles, .steps, .value-grid, .demo { grid-template-columns: 1fr; }
   .demo-left { border-right: none; border-bottom: 1px solid var(--border); }
   .demo-left, .demo-right { padding: 24px; }
-  .hero-actions { flex-direction: column; align-items: center; }
-  .hero-actions .btn { width: 100%; max-width: 320px; }
+
+  .hero-actions { flex-direction: column; align-items: center; gap: 10px; }
+  .hero-actions .btn { width: 100%; max-width: 300px; }
+  .scroll-hint { bottom: 16px; }
 
   footer { flex-direction: column; padding: 24px 20px; }
   .footer-right { text-align: left; }

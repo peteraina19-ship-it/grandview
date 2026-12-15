@@ -12,11 +12,35 @@ export default function Header() {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 24)
-    window.addEventListener('scroll', on, { passive: true })
-    on()
-    return () => window.removeEventListener('scroll', on)
+    let ticking = false
+
+    const update = () => {
+      ticking = false
+      setScrolled(window.scrollY > 48)
+    }
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true
+        window.requestAnimationFrame(update)
+      }
+    }
+
+    // Reset on mount/refresh — don't let browser scroll restoration shrink the logo
+    const initTimer = window.setTimeout(update, 60)
+
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.clearTimeout(initTimer)
+      window.removeEventListener('scroll', onScroll)
+    }
   }, [])
+
+  const handleLogoClick = (e) => {
+    e.preventDefault()
+    setOpen(false)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
   return (
     <motion.header
@@ -26,9 +50,9 @@ export default function Header() {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
     >
       <a
-        href="#"
+        href="/"
         className="logo"
-        onClick={() => setOpen(false)}
+        onClick={handleLogoClick}
         aria-label="Grandview Computational Geography Company Ltd"
       >
         <div className="logo-mark">
