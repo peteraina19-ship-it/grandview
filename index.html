@@ -1,56 +1,383 @@
 <!DOCTYPE html>
 <html lang="en-NG">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Grandview Computational Geography Company Limited. Trusted digital geography for Nigeria's institutions, communities and enterprises."><meta name="theme-color" content="#102c44"><title>Grandview — Geography. Intelligence. Computed.</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Grandview Computational Geography Company Limited. Trusted digital geography for Nigeria's institutions, communities and enterprises.">
+  <meta name="theme-color" content="#102c44">
+  <title>Grandview — Geography. Intelligence. Computed.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header" id="top"><div class="shell nav">
-<a class="brand" href="#top" aria-label="Grandview home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>GRANDVIEW</strong><small>COMPUTATIONAL GEOGRAPHY</small></span></a>
-<button class="menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
-<nav id="navigation" aria-label="Main navigation"><a href="#technology">Technology</a><a href="#solutions">Who it’s for</a><a href="#portfolio">Solutions</a><a href="#about">About</a><a class="button small" href="#briefing">Request a briefing</a></nav>
-</div></header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title">
-<div class="shell hero-inner">
-<div class="hero-copy"><div class="kicker"><span></span>NIGERIA FIRST. AFRICA NEXT.</div>
-<h1 id="hero-title">Geography.<br>Intelligence.<br><em>Computed.</em></h1>
-<p>Trusted digital geography for Nigeria’s institutions, communities and enterprises.</p>
-<div class="hero-actions"><a class="button" href="#briefing">Request a briefing</a><a class="quiet-link" href="#technology">Explore our technology</a></div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" id="top">
+    <div class="shell nav">
+      <a class="brand" href="#top" aria-label="Grandview home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>
+          <strong>GRANDVIEW</strong>
+          <small>COMPUTATIONAL GEOGRAPHY</small>
+        </span>
+      </a>
+
+      <button class="menu" aria-expanded="false" aria-controls="navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <b class="sr-only">Open menu</b>
+      </button>
+
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#technology">Technology</a>
+        <a href="#solutions">Who it's for</a>
+        <a href="#portfolio">Solutions</a>
+        <a href="#about">About</a>
+        <a class="button small" href="#briefing">Request a briefing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <div class="kicker"><span></span>NIGERIA FIRST. AFRICA NEXT.</div>
+          <h1 id="hero-title">
+            Geography.<br>
+            Intelligence.<br>
+            <em>Computed.</em>
+          </h1>
+          <p>Trusted digital geography for Nigeria's institutions, communities and enterprises.</p>
+          <div class="hero-actions">
+            <a class="button" href="#briefing">Request a briefing</a>
+            <a class="quiet-link" href="#technology">Explore our technology</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img src="assets/nigeria-geography.webp" alt="Illustrative aerial view inspired by a Nigerian city, showing roads, neighbourhoods and a lagoon" width="1000" height="830" fetchpriority="high">
+          <div class="grid-overlay" aria-hidden="true"></div>
+          <figcaption>Illustrative visual of Nigerian urban geography.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="intro" id="technology">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow">WHAT WE DO</p>
+          <h2>Make places discoverable,<br class="desktop"> resolvable and trustworthy.</h2>
+          <p>From named streets and estates to markets, landmarks and villages, we are building technology that makes location useful in the real world.</p>
+        </div>
+
+        <div class="capabilities">
+          <article class="capability">
+            <div class="symbol grid-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <h3>Digital addressing</h3>
+            <p>Resolve different ways of describing a place into consistent, usable geographic references.</p>
+          </article>
+
+          <article class="capability">
+            <div class="symbol target-symbol" aria-hidden="true"><span></span></div>
+            <h3>Location intelligence</h3>
+            <p>Turn geography into insight for better planning, delivery and business decisions.</p>
+          </article>
+
+          <article class="capability">
+            <div class="symbol trust-symbol" aria-hidden="true"><span>✓</span></div>
+            <h3>Location-enabled trust</h3>
+            <p>Support appropriate evidence, assurance and attestation when location matters.</p>
+          </article>
+        </div>
+
+        <div class="lr">
+          <div class="lr-head">
+            <p class="eyebrow">THE ADDRESSING PROBLEM</p>
+            <h3>A place can be known to its neighbours and remain unknown to the system.</h3>
+            <p>Across Nigeria, people identify places through landmarks, directions, nearby buildings and local descriptions. But can those descriptions reliably identify the same place to everyone?</p>
+          </div>
+
+          <div class="said" role="group" aria-label="Follow one location through three stages">
+            <p class="lr-label">Follow one location through three stages</p>
+
+            <button type="button" aria-pressed="true" data-v="Not yet|Not yet|Not checked|No|Add the geographical area">
+              <small>01 · Description</small>
+              <span>"The blue gate behind Unity Market."</span>
+              <em>Needs more context</em>
+              <small>A familiar description to someone who knows the area, but which Unity Market? Which blue gate?</small>
+            </button>
+
+            <button type="button" aria-pressed="false" data-v="Yes · Ilorin|Not yet|Not checked|No|Verify against geographical records">
+              <small>02 · Geographical context</small>
+              <span>"Blue gate behind Unity Market, Ilorin, Kwara State, Nigeria."</span>
+              <em>More specific, not yet verified</em>
+              <small>We now know the general area, but we still haven't established the exact property.</small>
+            </button>
+
+            <button type="button" aria-pressed="false" data-v="Yes · Ilorin|Yes, in this illustration|Yes, a sample record|Yes · GV-001 (sample)|Nothing more in this example">
+              <small>03 · Geographical identification</small>
+              <span>Check against structured geographical records.</span>
+              <em>Illustrative matching record</em>
+              <small>A unique location can only be established when the geographical information and supporting evidence identify the same place.</small>
+            </button>
+          </div>
+
+          <div class="resolved" aria-live="polite">
+            <p class="lr-label">Grandview resolution result</p>
+            <h4>Can we confidently identify this place?</h4>
+            <dl>
+              <div>
+                <dt>General area identified?</dt>
+                <dd>Not yet</dd>
+              </div>
+              <div>
+                <dt>Exact place established?</dt>
+                <dd>Not yet</dd>
+              </div>
+              <div>
+                <dt>Matching record verified?</dt>
+                <dd>Not checked</dd>
+              </div>
+              <div>
+                <dt>Digital reference issued?</dt>
+                <dd>No</dd>
+              </div>
+              <div>
+                <dt>Next requirement</dt>
+                <dd>Add the geographical area</dd>
+              </div>
+            </dl>
+            <p><b>A description is not yet a geographical identity.</b> A reliable reference requires a location that can be consistently identified and verified.</p>
+            <small>Illustrative demonstration. Not a live resolution service.</small>
+          </div>
+
+          <div class="lr-close">
+            <p><b>A place can exist, be known, and still be impossible to identify reliably.</b></p>
+            <p>Grandview is building geographical infrastructure to make locations identifiable, referenceable and usable across different systems. Informality does not mean invisibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G-TRIADS -->
+    <section class="triads" id="solutions">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow">G-TRIADS</p>
+          <h2>One foundation.<br>Three pathways.</h2>
+          <p>Our approach brings together public institutions, local communities and private enterprise without unnecessary centralisation.</p>
+        </div>
+
+        <div class="strategy">
+          <article>
+            <p class="pathway">FEDERAL</p>
+            <h3>G-FEDNAS</h3>
+            <p class="full-name">Grandview Federated Digital National Addressing System</p>
+            <p>Federated addressing and interoperability for participating institutions.</p>
+            <ul>
+              <li>Shared address standards</li>
+              <li>Data exchange between institutions</li>
+            </ul>
+            <a href="#briefing" data-interest="Federal interoperability">Discuss institutional collaboration</a>
+          </article>
+
+          <article>
+            <p class="pathway">COMMUNITY</p>
+            <h3>G-COFEDS</h3>
+            <p class="full-name">Grandview Community First Empowerment and Development System</p>
+            <p>Make places and services more discoverable and support community-first development.</p>
+            <ul>
+              <li>Finding markets, landmarks and villages</li>
+              <li>Local service planning</li>
+            </ul>
+            <a href="#briefing" data-interest="Community and local government">Discuss a community pilot</a>
+          </article>
+
+          <article>
+            <p class="pathway">ENTERPRISE</p>
+            <h3>G-ELITAS</h3>
+            <p class="full-name">Enterprise location-enabled solutions</p>
+            <p>Connect geographic intelligence to practical commercial and operational use cases.</p>
+            <ul>
+              <li>Delivery and field visits</li>
+              <li>Location checks in business workflows</li>
+            </ul>
+            <a href="#briefing" data-interest="Enterprise integration">Discuss enterprise integration</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+      <div class="shell">
+        <div class="section-intro">
+          <p class="eyebrow">SELECTED SOLUTION AREAS</p>
+          <h2>Designed for real challenges.</h2>
+          <p>Explore three priority areas for institutional engagement.</p>
+        </div>
+
+        <div class="solutions-list">
+          <article>
+            <div class="solution-name">
+              <span>ADDRESS VERIFICATION &amp; RESOLUTION</span>
+              <h3>GeoResolver</h3>
+            </div>
+            <p>Reconcile landmark descriptions, address variants and geographic references to support more consistent location understanding.</p>
+            <a href="#briefing" data-interest="GeoResolver">Discuss use case</a>
+          </article>
+
+          <article>
+            <div class="solution-name">
+              <span>COMMUNITY-FIRST GEOGRAPHY</span>
+              <h3>G-CODARS</h3>
+            </div>
+            <p>Grandview Community-first Digital Addressing &amp; Resolution System: focused on place discovery and resolution.</p>
+            <a href="#briefing" data-interest="G-CODARS">Discuss use case</a>
+          </article>
+
+          <article>
+            <div class="solution-name">
+              <span>ASSURANCE &amp; ATTESTATION</span>
+              <h3>G-LETUA</h3>
+            </div>
+            <p>Location-Enabled Trust Universal Architecture: location-aware trust for appropriately authorised workflows.</p>
+            <a href="#briefing" data-interest="G-LETUA">Discuss use case</a>
+          </article>
+        </div>
+
+        <div class="sectors">
+          <h3>Start from your sector</h3>
+
+          <details name="sector">
+            <summary>Public revenue and address verification</summary>
+            <p>Records that cannot be tied to a findable place are hard to follow up.</p>
+            <a href="#briefing" data-interest="GeoResolver">Discuss GeoResolver for this</a>
+          </details>
+
+          <details name="sector">
+            <summary>Banking and insurance onboarding</summary>
+            <p>A written address alone may not show which place a customer means.</p>
+            <a href="#briefing" data-interest="G-LETUA">Discuss G-LETUA for this</a>
+          </details>
+
+          <details name="sector">
+            <summary>Education and examinations</summary>
+            <p>Schools and examination centres need to be identified without confusion.</p>
+            <a href="#briefing" data-interest="G-LETUA">Discuss G-LETUA for this</a>
+          </details>
+
+          <details name="sector">
+            <summary>Utilities and infrastructure</summary>
+            <p>Field teams lose time when service points are described differently.</p>
+            <a href="#briefing" data-interest="G-CODARS">Discuss G-CODARS for this</a>
+          </details>
+        </div>
+
+        <p class="portfolio-note">Scope and availability are confirmed during an institutional briefing.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="shell about-grid">
+        <div>
+          <p class="eyebrow">ABOUT GRANDVIEW</p>
+          <h2>A place must be identified before it can be reached, served or developed.</h2>
+          <p>Grandview Computational Geography Company Limited is building indigenous computational geography and digital addressing infrastructure for a more connected, inclusive digital economy.</p>
+          <p>We are working to make people, businesses, communities and places geographically identifiable, creating reliable location references that make them easier to locate, access, understand and serve.</p>
+          <p><strong>Our founding conviction: Informality does not mean invisibility.</strong></p>
+        </div>
+
+        <div class="founder">
+          <p class="eyebrow">LEADERSHIP</p>
+          <h3>Bisi Adegbuyi</h3>
+          <p class="role">Chairman, Founder and Systems Architect</p>
+          <p>Former Postmaster-General / CEO of NIPOST (2016–2019). Lawyer and WSIS Prize Laureate (2018).</p>
+          <div class="values">
+            <b>Minimum cost.</b>
+            <b>Maximum benefits.</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="briefing">
+      <div class="shell contact-grid">
+      <div class="contact-copy">
+  <p class="eyebrow">LET'S WORK TOGETHER</p>
+  <h2>Request a<br>private briefing.</h2>
+  <p>For public institutions, community partners and enterprises interested in practical, location-enabled solutions.</p>
+  <p class="notice">Your information will be handled in accordance with our <a href="privacy.html">Privacy Notice</a>.</p>
 </div>
-<figure class="hero-visual">
-<img src="assets/nigeria-geography.webp" alt="Illustrative aerial view inspired by a Nigerian city, showing roads, neighbourhoods and a lagoon" width="1000" height="830" fetchpriority="high">
-<div class="grid-overlay" aria-hidden="true"></div>
-<figcaption>Illustrative visual of Nigerian urban geography.</figcaption>
-</figure></div>
-</section>
-<section class="intro" id="technology"><div class="shell">
-<div class="section-intro"><p class="eyebrow">WHAT WE DO</p><h2>Make places discoverable,<br class="desktop"> resolvable and trustworthy.</h2><p>From named streets and estates to markets, landmarks and villages, we build technology that makes location useful in the real world.</p></div>
-<div class="capabilities">
-<article class="capability"><div class="symbol grid-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span></div><h3>Digital addressing</h3><p>Resolve different ways of describing a place into consistent, usable geographic references.</p></article>
-<article class="capability"><div class="symbol target-symbol" aria-hidden="true"><span></span></div><h3>Location intelligence</h3><p>Turn geography into insight for better planning, delivery and business decisions.</p></article>
-<article class="capability"><div class="symbol trust-symbol" aria-hidden="true"><span>✓</span></div><h3>Location-enabled trust</h3><p>Support appropriate evidence, assurance and attestation when location matters.</p></article>
-</div><div class="lr"><div class="lr-head"><p class="eyebrow">THE ADDRESSING PROBLEM</p><h3>A place can be known to its neighbours and remain unknown to the system.</h3><p>Across Nigeria, people identify places through landmarks, directions, nearby buildings and local descriptions. But can those descriptions reliably identify the same place to everyone?</p></div>
-<div class="said" role="group" aria-label="Follow one location through three stages"><p class="lr-label">Follow one location through three stages</p><button type="button" aria-pressed="true" data-v="Not yet|Not yet|Not checked|No|Add the geographical area"><small>01 · Description</small><span>“The blue gate behind Unity Market.”</span><em>Needs more context</em><small>A familiar description to someone who knows the area, but which Unity Market? Which blue gate?</small></button><button type="button" aria-pressed="false" data-v="Yes · Ilorin|Not yet|Not checked|No|Verify against geographical records"><small>02 · Geographical context</small><span>“Blue gate behind Unity Market, Ilorin, Kwara State, Nigeria.”</span><em>More specific, not yet verified</em><small>We now know the general area, but we still haven’t established the exact property.</small></button><button type="button" aria-pressed="false" data-v="Yes · Ilorin|Yes, in this illustration|Yes, a sample record|Yes · GV-001 (sample)|Nothing more in this example"><small>03 · Geographical identification</small><span>Check against structured geographical records.</span><em>Illustrative matching record</em><small>A unique location can only be established when the geographical information and supporting evidence identify the same place.</small></button></div>
-<div class="resolved" aria-live="polite"><p class="lr-label">Grandview resolution result</p><h4>Can we confidently identify this place?</h4><dl><div><dt>General area identified?</dt><dd>Not yet</dd></div><div><dt>Exact place established?</dt><dd>Not yet</dd></div><div><dt>Matching record verified?</dt><dd>Not checked</dd></div><div><dt>Digital reference issued?</dt><dd>No</dd></div><div><dt>Next requirement</dt><dd>Add the geographical area</dd></div></dl><p><b>A description is not yet a geographical identity.</b> A reliable reference requires a location that can be consistently identified and verified.</p><small>Illustrative demonstration. Not a live resolution service.</small></div>
-<div class="lr-close"><p><b>A place can exist, be known, and still be impossible to identify reliably.</b></p><p>Grandview is building geographical infrastructure to make locations identifiable, referenceable and usable across different systems. Informality does not mean invisibility.</p></div></div>
-</div></section>
-<section class="triads" id="solutions"><div class="shell"><div class="section-intro"><p class="eyebrow">G-TRIADS</p><h2>One foundation.<br>Three pathways.</h2><p>Our approach brings together public institutions, local communities and private enterprise without unnecessary centralisation.</p></div>
-<div class="strategy">
-<article><p class="pathway">FEDERAL</p><h3>G-FEDNAS</h3><p class="full-name">Grandview Federated Digital National Addressing System</p><p>Federated addressing and interoperability for participating institutions.</p><ul><li>Shared address standards</li><li>Data exchange between institutions</li></ul><a href="#briefing" data-interest="Federal interoperability">Discuss institutional collaboration</a></article>
-<article><p class="pathway">COMMUNITY</p><h3>G-COFEDS</h3><p class="full-name">Grandview Community First Empowerment and Development System</p><p>Make places and services more discoverable and support community-first development.</p><ul><li>Finding markets, landmarks and villages</li><li>Local service planning</li></ul><a href="#briefing" data-interest="Community and local government">Discuss a community pilot</a></article>
-<article><p class="pathway">ENTERPRISE</p><h3>G-ELITAS</h3><p class="full-name">Enterprise location-enabled solutions</p><p>Connect geographic intelligence to practical commercial and operational use cases.</p><ul><li>Delivery and field visits</li><li>Location checks in business workflows</li></ul><a href="#briefing" data-interest="Enterprise integration">Discuss enterprise integration</a></article>
-</div></div></section>
-<section class="portfolio" id="portfolio"><div class="shell"><div class="section-intro"><p class="eyebrow">SELECTED SOLUTION AREAS</p><h2>Designed for real challenges.</h2><p>Explore three priority areas for institutional engagement.</p></div>
-<div class="solutions-list">
-<article><div class="solution-name"><span>ADDRESS VERIFICATION &amp; RESOLUTION</span><h3>GeoResolver</h3><span class="status">Status to be confirmed</span></div><p>Reconcile landmark descriptions, address variants and geographic references to support more consistent location understanding.</p><a href="#briefing" data-interest="GeoResolver">Discuss use case</a></article>
-<article><div class="solution-name"><span>COMMUNITY-FIRST GEOGRAPHY</span><h3>G-CODARS</h3><span class="status">Status to be confirmed</span></div><p>Grandview Community-first Digital Addressing &amp; Resolution System: focused on place discovery and resolution.</p><a href="#briefing" data-interest="G-CODARS">Discuss use case</a></article>
-<article><div class="solution-name"><span>ASSURANCE &amp; ATTESTATION</span><h3>G-LETUA</h3><span class="status">Status to be confirmed</span></div><p>Location-Enabled Trust Universal Architecture: location-aware trust for appropriately authorised workflows.</p><a href="#briefing" data-interest="G-LETUA">Discuss use case</a></article>
-</div><div class="sectors"><h3>Start from your sector</h3><details name="sector"><summary>Public revenue and address verification</summary><p>Records that cannot be tied to a findable place are hard to follow up.</p><a href="#briefing" data-interest="GeoResolver">Discuss GeoResolver for this</a></details><details name="sector"><summary>Banking and insurance onboarding</summary><p>A written address alone may not show which place a customer means.</p><a href="#briefing" data-interest="G-LETUA">Discuss G-LETUA for this</a></details><details name="sector"><summary>Education and examinations</summary><p>Schools and examination centres need to be identified without confusion.</p><a href="#briefing" data-interest="G-LETUA">Discuss G-LETUA for this</a></details><details name="sector"><summary>Utilities and infrastructure</summary><p>Field teams lose time when service points are described differently.</p><a href="#briefing" data-interest="G-CODARS">Discuss G-CODARS for this</a></details></div><p class="portfolio-note">Scope and availability are confirmed during an institutional briefing.</p></div></section>
-<section class="about" id="about"><div class="shell about-grid"><div><p class="eyebrow">ABOUT GRANDVIEW</p><h2>A place must be identified before it can be reached, served or developed.</h2><p>Grandview Computational Geography Company Limited is building indigenous computational geography and digital addressing infrastructure for a more connected, inclusive digital economy.</p><p>We are working to make people, businesses, communities and places geographically identifiable, creating reliable location references that make them easier to locate, access, understand and serve.</p><p><strong>Our founding conviction: Informality does not mean invisibility.</strong></p></div><div class="founder"><p class="eyebrow">LEADERSHIP</p><h3>Bisi Adegbuyi</h3><p class="role">Chairman, Founder and Systems Architect</p><p>Former Postmaster-General / CEO of NIPOST (2016–2019). Lawyer and WSIS Prize Laureate (2018).</p><div class="values"><b>Minimum cost.</b><b>Maximum benefits.</b></div></div></div></section>
-<section class="contact" id="briefing"><div class="shell contact-grid"><div class="contact-copy"><p class="eyebrow">LET'S WORK TOGETHER</p><h2>Request a<br>private briefing.</h2><p>For public institutions, community partners and enterprises interested in practical, location-enabled solutions.</p><p class="notice">Your details are sent to Grandview through Formspree, a form delivery service. See our <a href="privacy.html">privacy notice</a>.</p></div>
-<form id="briefing-form" class="briefing-form" action="https://formspree.io/f/xeakvzdg" method="POST"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden><input type="hidden" name="_subject" value="Grandview website: briefing request"><label for="organisation">Organisation</label><input id="organisation" name="organisation" placeholder="Your organisation" autocomplete="organization" required>
-<label for="interest">Area of interest</label><select id="interest" name="interest" required><option value="">Choose an area</option><option>Federal interoperability</option><option>Community and local government</option><option>Enterprise integration</option><option>GeoResolver</option><option>G-CODARS</option><option>G-LETUA</option><option>General institutional briefing</option></select>
-<label for="message">Briefing topic <span>(optional)</span></label><textarea id="message" name="message" rows="3" placeholder="What would you like to discuss?"></textarea>
-<button class="button" type="submit">Send briefing request</button><p id="result" role="status" aria-live="polite"></p></form>
-</div></section></main>
-<footer class="footer"><div class="shell footer-inner"><div><a href="#top" class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>GRANDVIEW</strong><small>COMPUTATIONAL GEOGRAPHY</small></span></a><p>Grandview Computational Geography Company Limited</p></div><div class="footer-links"><a href="#technology">Technology</a><a href="#portfolio">Solutions</a><a href="#about">About</a><a href="#briefing">Request a briefing</a><a href="privacy.html">Privacy notice</a><a href="#top">Back to top</a><span>© 2026 Grandview</span></div></div></footer>
-<script src="main.js"></script></body></html>
+
+        <form id="briefing-form" class="briefing-form" action="https://formspree.io/f/xeakvzdg" method="POST">
+          <label for="name">Your name</label>
+          <input id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <input type="hidden" name="_subject" value="Grandview website: briefing request">
+
+          <label for="organisation">Organisation</label>
+          <input id="organisation" name="organisation" placeholder="Your organisation" autocomplete="organization" required>
+
+          <label for="interest">Area of interest</label>
+          <select id="interest" name="interest" required>
+            <option value="">Choose an area</option>
+            <option>Federal interoperability</option>
+            <option>Community and local government</option>
+            <option>Enterprise integration</option>
+            <option>GeoResolver</option>
+            <option>G-CODARS</option>
+            <option>G-LETUA</option>
+            <option>General institutional briefing</option>
+          </select>
+
+          <label for="message">Briefing topic <span>(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="What would you like to discuss?"></textarea>
+
+          <button class="button" type="submit">Send briefing request</button>
+          <p id="result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>
+            <strong>GRANDVIEW</strong>
+            <small>COMPUTATIONAL GEOGRAPHY</small>
+          </span>
+        </a>
+        <p>Grandview Computational Geography Company Limited</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#technology">Technology</a>
+        <a href="#portfolio">Solutions</a>
+        <a href="#about">About</a>
+        <a href="#briefing">Request a briefing</a>
+        <a href="privacy.html">Privacy notice</a>
+        <a href="#top">Back to top</a>
+        <span>© 2026 Grandview</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
